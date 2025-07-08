@@ -1,5 +1,3 @@
-# Labs
-
 This page serves as a repository of experiments that are not yet decided or finalized.
 
 ## Extension Methods
